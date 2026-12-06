@@ -279,7 +279,8 @@ Recorded so the next revision can argue with it instead of re-researching it.
 - [Board Games Like Coup: Rebellion G54 — Ranked Recommendations](./board-games-like-coup-rebellion-g54.md) — the bluff-and-deduction category in depth, with similarity ratings to G54
 - [Fog of War Board Games](./fog-of-war-board-games.md) — hidden movement, block wargames, and shared blindness
 - [Power Bulletin! — Base Game and Expansions](./power-bulletin-gameplay.md) — an Indonesian card game for the same friends-night shelf
+- [Complots 2 — Gameplay, Clans, and the Nine Characters](./complots-2-gameplay.md) — the Coup successor on the bluff shelf
 
 ## Changelog
 
-- 2026-12-06 — first draft. 80 picks across 8 categories, specs read from the boardgamesbot.com BGG mirror and UltraBoardGames on the same date; BoardGameGeek itself returned `bot_blocked` and `401` throughout, so BGG values are mirror-derived.
+- 2026-12-06 — first draft. 80 picks across 8 categories, specs read from the boardgamesbot.com BGG mirror, UltraBoardGames, Wikipedia and the Hitster FAQ on the same date; BoardGameGeek itself returned `bot_blocked` and `401` throughout, so BGG values are mirror-derived. Editorial claims about table mood and posting potential are marked as this file's read.
