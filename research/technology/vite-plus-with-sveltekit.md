@@ -394,8 +394,13 @@ svelte-check --tsconfig ./tsconfig.json   # 0 errors, 0 warnings
 - [Vite CLI Dependencies](./vite-cli-dependencies.md) — what parses and what builds
   `vite`, and why Rolldown in v8 keeps Rollup-API plugins working.
 
+- [Svelte i18n Libraries](./svelte-i18n-libraries.md) — the i18n layer that sits on this
+  toolchain: Paraglide's Vite plugin as an official sv add-on, and sveltekit-i18n's
+  typegen needing Vite 8.
+
 ## Changelog
 
+- 2026-11-15: Cross-linked the Svelte i18n library comparison.
 - 2026-10-30: Added the lint and format deep dive: the Oxfmt svelte option is disabled by default,
   the three-layer split (Oxfmt on the whole SFC, Oxlint on script blocks only, tsgolint on .ts only),
   measured rule gaps inside SFCs, and the vp check formatting gate.

@@ -4,7 +4,7 @@ category: technology
 tags: [t3-code, electron, effect-ts, event-sourcing, expo, react-native, websocket, architecture]
 status: complete
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-11-16
 sources:
   - https://github.com/pingdotgg/t3code
   - https://github.com/pingdotgg/t3code/blob/33806e73555107b8ac8fb18fd15b9dfb87ec6557/docs/internals/overview.md
@@ -151,6 +151,7 @@ Stable, nightly, and preview channels; stable promotes the latest verified night
 
 ## Related
 
+- [T3 Code — How the Realtime WebSocket Actually Works](./t3-code-realtime-websocket.md) — the transport-level detail behind "185-method WS RPC contract": the snapshot/replay/synchronized handover, replay budgets vs. live-buffer failure, commit-then-publish ordering, ack-driven backpressure, and the client's backoff and silent-socket probe.
 - [T3 Code × pi — How an Orchestrator Drives the pi Coding Agent Over RPC](./t3-code-pi-coding-agent-integration.md) — the ws-method peer that consumes the provider registry: detached `pi --mode rpc`, the injected extension carrying permissions and the MCP bridge, and settle-probe turn control.
 - [T3 Code — How It Ships](./t3-code-distribution.md) — the packaging and release side: CLI archives, the npm launcher, six signed desktop artifacts, updater feeds, and the stable/nightly/preview trains.
 - [T3 Code — Context Handoff When Switching CLI Providers](./t3-code-provider-switch-context-handoff.md) — the same commit, focused on orchestration state: detach/lazy-reopen, native resume vs. `ContextHandoff` summaries.
@@ -160,4 +161,5 @@ Stable, nightly, and preview channels; stable promotes the latest verified night
 
 ## Changelog
 
+- 2026-11-16 — added a cross-link to [T3 Code — How the Realtime WebSocket Actually Works](./t3-code-realtime-websocket.md); no claim in this file changed.
 - 2026-10-29 — created. Source crawl by two delegated scouts against `github.com/pingdotgg/t3code` @ `33806e73555107b8ac8fb18fd15b9dfb87ec6557`; `node:sqlite`, xterm absence, port 3773, and the 185-method RPC count spot-checked by hand. In-repo docs read at the same SHA.

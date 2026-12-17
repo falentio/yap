@@ -110,7 +110,9 @@ E-commerce revenue by market, 2026 (Statista/eMarketer via [easyappsecom](https:
 ## Related
 
 - [Business index](./README.md) — this file's category.
+- [Svelte i18n Libraries — Paraglide, svelte-i18n, sveltekit-i18n, typesafe-i18n and the Rest](../technology/svelte-i18n-libraries.md) — the complementary question: which library implements the locale set once the ranking says which locale to add next.
 
 ## Changelog
 
+- 2026-11-15 — cross-linked the Svelte i18n library comparison.
 - 2026-10-10 — created; research via TinyFish search/fetch.

@@ -424,6 +424,7 @@ the game supports up to 6 players without an asymmetric role split [2](https://n
 
 ## Related
 
+- [Four-Player Card Games on a Standard Deck](./four-player-card-games.md) — the standard-deck counterpart: how the classic 4-player families (partnership trick-taking, climbing, melding) split, for contrast with an original card-driven design.
 - [Fog of War Board Games — Hidden Movement, Block Wargames, and Shared Blindness](../product/fog-of-war-board-games.md) — the genre survey this design sits inside; MATI LAMPU is the file's cleanest example of the "shared blindness" family (the fog is a table-wide light level, not a hidden player).
 - [Mascarade — Bluffing Game Guidelines](../../mascarade-guidelines.md) — the repo's other
   hidden-information game doc; *Mascarade* hides *identity*, *Mati Lampu* hides
